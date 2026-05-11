@@ -63,11 +63,37 @@
 
      L 278 Type Annotation em Callbacks
 
-     L 279 Executando o Scripts Compilados no Browser   erro
+     L 279 Executando o Scripts Compilados no Browser  
+     nb:Exebir a pasta dist-index.html
 
      L 280 Compilacao Automatica
 
-     L 281 Extensoes Ts e Js
+
+    nb: meu package.json =
+      "scripts": {
+    "build": "tsc -w",
+
+    = A configracao acima é para compilar o codigo automaticamente toda vez que salvar o arquivo, 
+    o comando "tsc -w" é um atalho para "tsc --watch", que significa "TypeScript Compiler Watch Mode".
+
+
+
+     A ideia e adicionar a extensao JS nas impotacoes nos scripts para evitar erros de importacao, e 
+     depois usar o comando " npm run build " para compilar automaticamente o codigo toda vez que salvar
+     o arquivo.
+
+     e o npm rum build é um comando que executa o script definido no package.json, 
+     nesse caso ele executa o comando "tsc -w" que compila o código TypeScript
+    automaticamente toda vez que salvar um arquivo.
+
+    O npm run build aciona o comando "tsc -w" configurado no script, iniciando 
+    a compilação automática do TypeScript para JavaScript.
+
+    O **npm run build** lê a instrução **"tsc -w"** no seu arquivo, acionando o 
+    compilador que monitora alterações e converte seu código 
+    TypeScript em JavaScript funcional para o navegador instantaneamente.
+
+     L 281 Extensoes Ts e Js ainda erro
 
      L 282 Tipos Null e Undefined
 

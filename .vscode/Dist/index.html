@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <script type="module" defer>
+        // aqui fiz a importacao do modulo que criei no script1.ts,
+        //  e como o script1.ts tem a funcao bootstrap, entao chamei ela aqui para ser executada
+        // o defer é para garantir que o script seja executado somente depois que o HTML for completamente 
+        // carregado, evitando erros de referência a elementos que ainda não existem no DOM.
+        import { bootstrap } from "./script1.js";
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

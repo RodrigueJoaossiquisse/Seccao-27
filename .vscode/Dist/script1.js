@@ -1,0 +1,6 @@
+export function bootstrap() {
+    console.log(`Script Carregado com Sucesso e de forma automatica!`);
+}
+
+// o bootstrap Inicializa o sistema e organiza o carregamento inicial do código
+bootstrap();
