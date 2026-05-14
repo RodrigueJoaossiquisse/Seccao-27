@@ -34,3 +34,4 @@ findAddressAsync(customer, (address) => {
 // endereço foi encontrado e imprime o resultado no console.
 export { processTotal, findAddressAsync };
 // por fim exportei as funções para que possam ser usadas em outros módulos, como o script1.ts.
+//# sourceMappingURL=T-Type-Callbacks.js.map
