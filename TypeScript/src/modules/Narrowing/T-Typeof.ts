@@ -1,11 +1,17 @@
 export const bootstrap = (): void => {
     const x = `teste`;
+    
     console.log('String:', typeof x);
-    console.log('number:', typeof 123);
-    console.log('boolean:', typeof true);
-    console.log('symbol:', typeof Symbol('teste'));
-}
+    console.log('Number:', typeof 123);
+    console.log('Boolean:', typeof true);
+    console.log('Symbol:', typeof Symbol('teste'));
+    console.log('Undefined:', typeof undefined);
+    console.log('Object:', typeof { nome: 'Exemplo' });
+};
 
-// truthy
-console.log(true? `truthy`: `fals7`):
-console.log()
+// Teste de Truthy/Falsy
+// O operador ternário (condition ? expr1 : expr2)
+console.log(true ? 'Truthy' : 'Falsy'); 
+
+// Execução da função
+bootstrap();

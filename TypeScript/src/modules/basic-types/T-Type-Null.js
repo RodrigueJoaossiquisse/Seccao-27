@@ -1,4 +1,4 @@
-export const bootstrap = () => {
+
     console.log(`Chegamos ate aqui!`);
     // null - Usamos 'any' ou 'null' para tipar se quisermos ser específicos
     let title = null;
@@ -9,5 +9,5 @@ export const bootstrap = () => {
     let subtitle = undefined;
     console.log(`subtitle:`, subtitle);
     console.log(`subtitle (if): ${subtitle ? 'verdadeiro' : 'falso'}`);
-};
+;
 //# sourceMappingURL=T-Type-Null.js.map

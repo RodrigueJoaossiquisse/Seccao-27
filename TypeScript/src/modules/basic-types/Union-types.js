@@ -5,6 +5,7 @@ let shoppingCart = [200, 75, 12, `33.90`, `44`,];
 // isso funciona do seqginte modo, quando queremos acessar um valor do array, 
 // precisamos verificar o tipo de dado antes de realizar qualquer operação, para evitar erros de tipo
 export function totalize(value) {
+    
     return value
         .map(value => typeof value === 'number' ? value : parseFloat(value));
 }

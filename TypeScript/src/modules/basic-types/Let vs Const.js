@@ -8,3 +8,4 @@ export {};
 // como deixei a variavel 3 em constant quando eu troco por 
 // uma inforacao desigual a da frase 3 o TS da erro.
 //# sourceMappingURL=Let%20vs%20Const.js.map
+console.log(phrase3);

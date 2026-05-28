@@ -9,3 +9,5 @@ export {};
 // A função destas duas constantes dar nomes individuais aos itens da lista no
 //  caso id titulo e outros.
 //# sourceMappingURL=T_type-tuple.js.map
+
+console.log(filmarray);

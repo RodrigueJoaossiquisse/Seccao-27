@@ -43,3 +43,4 @@ else {
 export { calculateTotal, getPrincipalAddress };
 // e por fim exportamos as funções para que possam ser usadas em outros módulos, como o script1.ts.
 //# sourceMappingURL=T-type-annotation.js.map
+
