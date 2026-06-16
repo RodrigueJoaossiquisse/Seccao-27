@@ -2,7 +2,7 @@
  * 1. Enum e Types para Interseção
  */
 
-// Aqui defeni um um Enum para representar o status de um sistema, com os valores "ATIVO" e "INATIVO".
+// Aqui defeni um  Enum para representar o status de um sistema, com os valores "ATIVO" e "INATIVO".
 const SystemStatus = {
     Ativo: "ATIVO",
     Inativo: "INATIVO"
@@ -21,7 +21,7 @@ export const bootstrap = () => {
    
     const chaveUnica = Symbol("id-sistema");
     console.log(`Symbol:`, chaveUnica.toString());
-// Acima declarei uma variável chaveUnica do tipo Symbol, que é usada para criar identificadores únicos e imutáveis,
+// Acima declarei uma variável chave Unica do tipo Symbol, que é usada para criar identificadores únicos e imutáveis,
   
     let statusAtual = null;
     console.log(`Status Inicial:`, statusAtual);
